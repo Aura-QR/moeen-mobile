@@ -1,7 +1,7 @@
 import 'package:moean/core/theme/colors.dart';
 import 'package:moean/core/utils/constants/translations.dart';
 import 'package:moean/core/utils/cubit/theme/theme_cubit.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 // import 'package:url_launcher/url_launcher.dart';
 
 TranslationModel appTranslation() =>

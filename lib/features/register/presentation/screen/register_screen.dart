@@ -1,10 +1,9 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:moean/core/theme/colors.dart';
 import 'package:moean/core/utils/constants/spacing.dart';
 import 'package:moean/features/register/presentation/cubit/register_cubit.dart';
 import 'package:moean/features/register/presentation/cubit/register_state.dart';
-import 'package:moean/features/register/presentation/widgets/register_account_type_widget.dart';
 import 'package:moean/features/register/presentation/widgets/register_action_buttons_widget.dart';
 import 'package:moean/features/register/presentation/widgets/register_footer_widget.dart';
 import 'package:moean/features/register/presentation/widgets/register_form_widget.dart';

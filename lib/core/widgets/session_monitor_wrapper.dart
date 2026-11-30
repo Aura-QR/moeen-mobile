@@ -1,5 +1,5 @@
 import 'dart:async';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:moean/core/di/injections.dart';
 import 'package:moean/core/services/madrasati_session_service.dart';
 import 'package:moean/core/widgets/session_expired_dialog.dart';

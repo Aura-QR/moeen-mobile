@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:moean/core/utils/constants/spacing.dart';
 import 'package:moean/features/thank_you_certificates/presentation/widgets/certificates_design_section.dart';
 import 'package:moean/features/thank_you_certificates/presentation/widgets/certificates_header_section.dart';

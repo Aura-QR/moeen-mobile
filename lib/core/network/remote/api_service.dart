@@ -456,8 +456,8 @@ class ApiService {
     final response = await DioHelper.patchData(
       url: '$adminContactApi/$id',
       data: {
-        if (status != null) 'status': status,
-        if (adminNotes != null) 'admin_notes': adminNotes,
+        'status': ?status,
+        'admin_notes': ?adminNotes,
       },
     );
 
@@ -569,7 +569,7 @@ class ApiService {
   static Future<Either<Failure, List<CurriculumStageModel>>> getSubjects() async {
     try {
       final responseEither = await DioHelper.getData(url: subjectsApi);
-      return responseEither.fold(
+      return await responseEither.fold(
         (error) => Left(ServerFailure(error)),
         (response) {
           final List<dynamic> data = response.data is List ? response.data : (response.data['data'] ?? []);
@@ -584,7 +584,7 @@ class ApiService {
   static Future<Either<Failure, SubjectDetailsModel>> getSubjectLessons(int subjectId) async {
     try {
       final responseEither = await DioHelper.getData(url: subjectLessonsApi(subjectId));
-      return responseEither.fold(
+      return await responseEither.fold(
         (error) => Left(ServerFailure(error)),
         (response) {
           final data = response.data;

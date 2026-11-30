@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:moean/core/theme/colors.dart';
 import 'package:moean/core/theme/text_styles.dart';
@@ -77,13 +77,15 @@ class _SourceOptionCard extends StatelessWidget {
         ),
         child: Row(
           children: [
-            Radio<GenerationSource>(
-              value: value,
+            RadioGroup<GenerationSource>(
               groupValue: groupValue,
               onChanged: onChanged,
-              activeColor: ColorsManager.primaryColor,
-              materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
-              visualDensity: const VisualDensity(horizontal: -4, vertical: -4),
+              child: Radio<GenerationSource>(
+                value: value,
+                activeColor: ColorsManager.primaryColor,
+                materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                visualDensity: const VisualDensity(horizontal: -4, vertical: -4),
+              ),
             ),
             horizontalSpace8,
             Expanded(

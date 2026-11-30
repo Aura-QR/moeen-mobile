@@ -4,6 +4,7 @@ import 'dart:io';
 import 'dart:math';
 import 'dart:typed_data';
 
+import 'package:flutter/foundation.dart' show debugPrint;
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_inappwebview/flutter_inappwebview.dart';
 import 'package:moean/features/presentations/data/models/presentation_models.dart';
@@ -43,7 +44,7 @@ class PptxGeneratorService {
       final base64Str = base64Encode(bytes);
       coverImageBase64 = 'data:image/jpeg;base64,$base64Str';
     } catch (e) {
-      print('Could not load random cover image: $e');
+      debugPrint('Could not load random cover image: $e');
     }
 
     String openingImageBase64 = '';
@@ -52,7 +53,7 @@ class PptxGeneratorService {
       final Uint8List bytes = data.buffer.asUint8List();
       openingImageBase64 = 'data:image/jpeg;base64,${base64Encode(bytes)}';
     } catch (e) {
-      print('Could not load opening image: $e');
+      debugPrint('Could not load opening image: $e');
     }
 
     String greetingImageBase64 = '';
@@ -61,7 +62,7 @@ class PptxGeneratorService {
       final Uint8List bytes = data.buffer.asUint8List();
       greetingImageBase64 = 'data:image/jpeg;base64,${base64Encode(bytes)}';
     } catch (e) {
-      print('Could not load greeting image: $e');
+      debugPrint('Could not load greeting image: $e');
     }
 
     String duaImageBase64 = '';
@@ -70,7 +71,7 @@ class PptxGeneratorService {
       final Uint8List bytes = data.buffer.asUint8List();
       duaImageBase64 = 'data:image/jpeg;base64,${base64Encode(bytes)}';
     } catch (e) {
-      print('Could not load dua image: $e');
+      debugPrint('Could not load dua image: $e');
     }
 
     // Build context

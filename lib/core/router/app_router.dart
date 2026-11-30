@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:moean/main.dart';
 
 /// Centralized route constants and navigator helpers backed by [navigatorKey].

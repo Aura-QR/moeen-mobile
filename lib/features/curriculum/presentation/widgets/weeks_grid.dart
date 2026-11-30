@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:moean/core/utils/pdf_export_helper.dart';
 import 'package:moean/features/curriculum/data/models/curriculum_distribution_models.dart';
 import 'export_pdf_card.dart';

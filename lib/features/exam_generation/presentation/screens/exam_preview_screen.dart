@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:moean/core/theme/colors.dart';
 import 'package:moean/core/theme/text_styles.dart';
@@ -326,7 +326,7 @@ class _ExamPreviewScreenState extends State<ExamPreviewScreen> {
                           Text('وضع المعلم', style: TextStylesManager.bold14.copyWith(color: ColorsManager.mainText)),
                           Switch(
                             value: loadedState.isTeacherMode,
-                            activeColor: ColorsManager.primaryColor,
+                            activeThumbColor: ColorsManager.primaryColor,
                             onChanged: (val) => context.read<ExamPreviewCubit>().toggleMode(val),
                           ),
                         ],
@@ -338,7 +338,7 @@ class _ExamPreviewScreenState extends State<ExamPreviewScreen> {
                             Text('إظهار الإجابات', style: TextStylesManager.bold14.copyWith(color: ColorsManager.mainText)),
                             Switch(
                               value: loadedState.showAnswers,
-                              activeColor: ColorsManager.primaryColor,
+                              activeThumbColor: ColorsManager.primaryColor,
                               onChanged: (val) => context.read<ExamPreviewCubit>().toggleAnswers(val),
                             ),
                           ],
@@ -576,22 +576,26 @@ class _ExamPreviewScreenState extends State<ExamPreviewScreen> {
         children: [
           Row(
             children: [
-              Radio<String>(
-                value: 'صح',
+              RadioGroup<String>(
                 groupValue: isTrueCorrect ? 'صح' : null,
-                activeColor: ColorsManager.successColor,
                 onChanged: (_) {},
+                child: Radio<String>(
+                  value: 'صح',
+                  activeColor: ColorsManager.successColor,
+                ),
               ),
               Text(isEnglish ? 'True' : 'صح', style: TextStylesManager.bold14.copyWith(color: ColorsManager.mainText)),
             ],
           ),
           Row(
             children: [
-              Radio<String>(
-                value: 'خطأ',
+              RadioGroup<String>(
                 groupValue: isFalseCorrect ? 'خطأ' : null,
-                activeColor: ColorsManager.successColor,
                 onChanged: (_) {},
+                child: Radio<String>(
+                  value: 'خطأ',
+                  activeColor: ColorsManager.successColor,
+                ),
               ),
               Text(isEnglish ? 'False' : 'خطأ', style: TextStylesManager.bold14.copyWith(color: ColorsManager.mainText)),
             ],

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:moean/features/documents/data/models/document_defaults_model.dart';
 
 /// The «تعديل لهذا المستند فقط» fields (`input.header`), owned by a tool's cubit.

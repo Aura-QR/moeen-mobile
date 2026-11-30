@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:moean/core/network/remote/api_service.dart';
 import 'package:moean/features/exam_generation/data/models/curriculum_models.dart';
@@ -94,11 +95,11 @@ class ExamInfoCubit extends Cubit<ExamInfoState> {
     final endpoint = '/subjects';
     
     // --- Console Print ---
-    print('========== API CALL ==========');
-    print('ENDPOINT: $endpoint');
-    print('METHOD: GET');
-    print('BODY: {}');
-    print('==============================');
+    debugPrint('========== API CALL ==========');
+    debugPrint('ENDPOINT: $endpoint');
+    debugPrint('METHOD: GET');
+    debugPrint('BODY: {}');
+    debugPrint('==============================');
     // ---------------------
 
     final result = await ApiService.getSubjects();
@@ -178,11 +179,11 @@ class ExamInfoCubit extends Cubit<ExamInfoState> {
     final endpoint = '/subjects/$subjectId/lessons';
     
     // --- Console Print ---
-    print('========== API CALL ==========');
-    print('ENDPOINT: $endpoint');
-    print('METHOD: GET');
-    print('BODY: {}');
-    print('==============================');
+    debugPrint('========== API CALL ==========');
+    debugPrint('ENDPOINT: $endpoint');
+    debugPrint('METHOD: GET');
+    debugPrint('BODY: {}');
+    debugPrint('==============================');
     // ---------------------
 
     _emitUpdated();

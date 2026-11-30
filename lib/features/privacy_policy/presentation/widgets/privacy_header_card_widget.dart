@@ -1,18 +1,14 @@
-import 'package:flutter/material.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:moean/core/theme/colors.dart';
 import 'package:moean/core/theme/text_styles.dart';
 import 'package:moean/core/utils/constants/constants.dart';
 import 'package:moean/core/utils/constants/spacing.dart';
-import 'package:moean/features/privacy_policy/presentation/cubit/privacy_policy_cubit.dart';
-import 'package:moean/features/privacy_policy/presentation/cubit/privacy_policy_state.dart';
 
 class PrivacyHeaderCardWidget extends StatelessWidget {
   const PrivacyHeaderCardWidget({super.key});
 
   @override
   Widget build(BuildContext context) {
-    final cubit = PrivacyPolicyCubit.get(context);
 
     return Container(
       padding: const EdgeInsets.all(20),

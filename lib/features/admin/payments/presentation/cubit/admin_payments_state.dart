@@ -1,4 +1,3 @@
-import 'package:moean/features/payment/data/models/payment_model.dart';
 
 abstract class AdminPaymentsState {}
 

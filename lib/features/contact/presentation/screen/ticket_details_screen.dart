@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:moean/core/theme/colors.dart';
 import 'package:moean/core/theme/text_styles.dart';
@@ -49,12 +49,12 @@ class _TicketDetailsScreenState extends State<TicketDetailsScreen> {
           title: Column(
             children: [
               Text(
-                appTranslation().get('ticket_details') ?? 'تفاصيل التذكرة',
+                appTranslation().get('ticket_details'),
                 style: TextStylesManager.bold16.copyWith(color: ColorsManager.black),
               ),
               verticalSpace4,
               Text(
-                '${appTranslation().get('ticket_number') ?? 'التذكرة رقم'} #$ticketId',
+                '${appTranslation().get('ticket_number')} #$ticketId',
                 style: TextStylesManager.regular14.copyWith(color: Colors.grey.shade600),
               ),
             ],

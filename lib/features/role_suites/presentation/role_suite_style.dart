@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Distinct icon per school role key in «حقائب الأدوار».
 IconData roleSuiteIcon(String key) => switch (key) {

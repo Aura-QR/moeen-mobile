@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:moean/features/documents/presentation/widgets/document_actions_bar.dart';
 import 'package:moean/features/strategy_documentation/presentation/cubit/strategy_documentation_cubit.dart';

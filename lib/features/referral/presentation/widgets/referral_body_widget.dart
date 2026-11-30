@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:moean/core/theme/colors.dart';
 import 'package:moean/core/theme/text_styles.dart';
@@ -140,7 +140,7 @@ class ReferralBodyWidget extends StatelessWidget {
                     shrinkWrap: true,
                     physics: const NeverScrollableScrollPhysics(),
                     itemCount: dashboard.history.length,
-                    separatorBuilder: (_, __) => verticalSpace8,
+                    separatorBuilder: (_, _) => verticalSpace8,
                     itemBuilder: (_, i) =>
                         ReferralHistoryItemWidget(item: dashboard.history[i]),
                   ),

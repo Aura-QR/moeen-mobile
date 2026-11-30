@@ -1,5 +1,5 @@
 import 'dart:async';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:moean/core/di/injections.dart';
 import 'package:moean/core/services/email_block_service.dart';
 import 'package:moean/features/email_block/presentation/widgets/email_block_dialog.dart';

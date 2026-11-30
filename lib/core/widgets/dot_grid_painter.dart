@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A [CustomPainter] that draws a uniform dot-grid pattern.
 /// Used as a decorative background element across multiple screens.

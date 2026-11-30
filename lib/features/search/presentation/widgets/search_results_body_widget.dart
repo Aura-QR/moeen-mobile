@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:moean/core/theme/colors.dart';
 import 'package:moean/core/theme/text_styles.dart';
@@ -39,7 +39,7 @@ class SearchResultsBodyWidget extends StatelessWidget {
           ),
           successBuilder: (ctx) {
             if (!isLoaded) return const SizedBox.shrink();
-            final loaded = state as SearchLoaded;
+            final loaded = state;
             return Padding(
               padding: const EdgeInsets.symmetric(horizontal: 16),
               child: Column(

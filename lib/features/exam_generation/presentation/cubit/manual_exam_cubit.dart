@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:moean/features/exam_generation/domain/usecases/add_manual_question_usecase.dart';
 import 'manual_exam_state.dart';
@@ -23,7 +23,7 @@ class ManualExamCubit extends Cubit<ManualExamState> {
 
   ManualExamCubit(this.addManualQuestionUseCase) : super(ManualExamInitial());
 
-  static ManualExamCubit get(context) => BlocProvider.of(context);
+  static ManualExamCubit get(BuildContext context) => BlocProvider.of(context);
 
   void changeQuestionType(String type) {
     selectedQuestionType = type;

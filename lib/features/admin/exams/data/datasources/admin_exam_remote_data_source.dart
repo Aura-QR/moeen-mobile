@@ -55,7 +55,7 @@ class AdminExamRemoteDataSourceImpl implements AdminExamRemoteDataSource {
       url: adminReviewQuestionApi(questionId),
       data: {
         'decision': decision,
-        if (rejectionReason != null) 'rejection_reason': rejectionReason,
+        'rejection_reason': ?rejectionReason,
       },
     );
 

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:moean/core/theme/colors.dart';
 import 'package:moean/core/theme/text_styles.dart';
 import 'package:moean/core/utils/constants/constants.dart';
@@ -63,7 +63,7 @@ class _TicketChatHistoryState extends State<TicketChatHistory> {
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
               Text(
-                appTranslation().get('ticket_summary') ?? 'ملخص التذكرة',
+                appTranslation().get('ticket_summary'),
                 style: TextStylesManager.bold16.copyWith(color: ColorsManager.mainText),
               ),
               Container(
@@ -88,7 +88,7 @@ class _TicketChatHistoryState extends State<TicketChatHistory> {
               Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(appTranslation().get('date') ?? 'التاريخ', style: TextStylesManager.regular12.copyWith(color: ColorsManager.secondaryText)),
+                  Text(appTranslation().get('date'), style: TextStylesManager.regular12.copyWith(color: ColorsManager.secondaryText)),
                   verticalSpace4,
                   Text(createdAt, style: TextStylesManager.bold14.copyWith(color: ColorsManager.mainText)),
                 ],
@@ -119,7 +119,7 @@ class _TicketChatHistoryState extends State<TicketChatHistory> {
                   children: [
                     Expanded(
                       child: Text(
-                        appTranslation().get('original_message') ?? 'نص الرسالة الأصلي',
+                        appTranslation().get('original_message'),
                         style: TextStylesManager.bold14.copyWith(color: ColorsManager.mainText),
                       ),
                     ),
@@ -165,7 +165,7 @@ class _TicketChatHistoryState extends State<TicketChatHistory> {
               children: [
                 Expanded(
                   child: Text(
-                    appTranslation().get('original_message') ?? 'نص الرسالة الأصلي',
+                    appTranslation().get('original_message'),
                     style: TextStylesManager.bold16.copyWith(color: ColorsManager.mainText),
                   ),
                 ),
@@ -173,7 +173,7 @@ class _TicketChatHistoryState extends State<TicketChatHistory> {
                   mainAxisSize: MainAxisSize.min,
                   children: [
                     Text(
-                      '${appTranslation().get('chat_history') ?? 'المحادثة'} (${replies.length})',
+                      '${appTranslation().get('chat_history')} (${replies.length})',
                       style: TextStylesManager.bold16.copyWith(color: Colors.teal),
                     ),
                     horizontalSpace8,

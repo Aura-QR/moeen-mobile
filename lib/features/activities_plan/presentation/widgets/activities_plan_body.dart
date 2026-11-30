@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:moean/core/utils/constants/spacing.dart';
 import 'package:moean/features/activities_plan/presentation/cubit/activities_plan_cubit.dart';
 import 'package:moean/features/activities_plan/presentation/widgets/activities_domains_section.dart';

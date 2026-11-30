@@ -51,7 +51,7 @@ import 'package:moean/features/lab/presentation/screens/lab_library_screen.dart'
 import 'package:moean/features/admin/lab/data/repositories/admin_lab_repository.dart';
 import 'package:moean/features/admin/lab/presentation/cubit/admin_lab_cubit.dart';
 import 'package:moean/features/admin/lab/presentation/screens/admin_lab_screen.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:moean/core/di/injections.dart';
 import 'package:moean/features/home/presentation/widgets/download_extention.dart';
 import 'package:moean/features/hader_webview/presentation/screen/hader_webview_screen.dart';

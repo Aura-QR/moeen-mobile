@@ -26,7 +26,7 @@ class AdminPaymentsRepository {
         query: queryParameters,
       );
 
-      return responseEither.fold(
+      return await responseEither.fold(
         (error) => Left(error),
         (response) {
           final List<dynamic> dataList = response.data['data'];
@@ -54,7 +54,7 @@ class AdminPaymentsRepository {
         url: '$adminPaymentsApi/$paymentId/approve',
         data: {},
       );
-      return responseEither.fold(
+      return await responseEither.fold(
         (error) => Left(error),
         (response) => Right(response.data['message'] ?? 'Payment approved successfully'),
       );
@@ -69,7 +69,7 @@ class AdminPaymentsRepository {
         url: '$adminPaymentsApi/$paymentId/reject',
         data: {},
       );
-      return responseEither.fold(
+      return await responseEither.fold(
         (error) => Left(error),
         (response) => Right(response.data['message'] ?? 'Payment rejected successfully'),
       );

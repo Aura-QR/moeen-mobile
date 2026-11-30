@@ -803,15 +803,17 @@ class ExamWordService {
 
   static Future<void> shareWordFile(String filePath, String title, {bool isWorksheet = false}) async {
     final displayTitle = isWorksheet ? '$_worksheetTitlePrefix$title' : title;
-    await Share.shareXFiles(
-      [
-        XFile(
-          filePath,
-          mimeType: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
-          name: '$displayTitle.docx',
-        )
-      ],
-      text: isWorksheet ? displayTitle : 'اختبار: $title',
+    await SharePlus.instance.share(
+      ShareParams(
+        files: [
+          XFile(
+            filePath,
+            mimeType: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+            name: '$displayTitle.docx',
+          )
+        ],
+        text: isWorksheet ? displayTitle : 'اختبار: $title',
+      ),
     );
   }
 

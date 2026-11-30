@@ -1,6 +1,6 @@
 import 'package:moean/features/nafs/presentation/widgets/nafs_badge_widget.dart';
 import 'package:moean/features/tahsili/presentation/widgets/tahsili_badge_widget.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:moean/core/theme/colors.dart';
 import 'package:moean/core/theme/text_styles.dart';
 import 'package:moean/core/utils/constants/constants.dart';

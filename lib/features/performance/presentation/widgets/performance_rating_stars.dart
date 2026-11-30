@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:moean/core/theme/colors.dart';
 
 /// 1–[max] stars. Read-only when [onRate] is null.

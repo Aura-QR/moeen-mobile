@@ -1,5 +1,5 @@
 import 'dart:convert';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:moean/core/theme/colors.dart';
 import 'package:moean/core/theme/text_styles.dart';
@@ -109,7 +109,7 @@ class _CustomQuestionsScreenState extends State<CustomQuestionsScreen> {
                       successBuilder: (context) => ListView.separated(
                         controller: _scrollController,
                         itemCount: (paginationEntity?.data.length ?? 0) + (isPaginationLoading ? 1 : 0),
-                        separatorBuilder: (_, __) => verticalSpace16,
+                        separatorBuilder: (_, _) => verticalSpace16,
                         itemBuilder: (context, index) {
                           if (index == paginationEntity?.data.length) {
                             return const Center(child: CircularProgressIndicator());
@@ -280,7 +280,7 @@ class _CustomQuestionsScreenState extends State<CustomQuestionsScreen> {
                     child: Row(
                       children: [
                         Text(
-                          appTranslation().get('edit_question') ?? 'تعديل السؤال',
+                          appTranslation().get('edit_question'),
                           style: TextStylesManager.bold12.copyWith(color: ColorsManager.white),
                         ),
                         horizontalSpace4,
@@ -395,7 +395,7 @@ class _CustomQuestionsScreenState extends State<CustomQuestionsScreen> {
                 borderRadius: BorderRadius.circular(12),
               ),
               child: Text(
-                '${appTranslation().get('correct_answer') ?? "الإجابة الصحيحة"}: ${question.correctAnswer}',
+                '${appTranslation().get('correct_answer')}: ${question.correctAnswer}',
                 style: TextStylesManager.bold14.copyWith(color: const Color(0xFFF57F17)),
                 textAlign: TextAlign.right,
               ),

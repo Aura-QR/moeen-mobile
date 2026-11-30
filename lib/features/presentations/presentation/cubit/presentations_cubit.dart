@@ -268,10 +268,12 @@ class PresentationsCubit extends Cubit<PresentationsState> {
   Future<void> sharePresentationFile(String path, {Rect? sharePositionOrigin}) async {
     final title = selectedLesson?.title ?? 'Presentation';
     // iPad needs an anchor for the share popover, or nothing appears.
-    await Share.shareXFiles(
-      [XFile(path)],
-      text: 'Presentation: $title',
-      sharePositionOrigin: sharePositionOrigin,
+    await SharePlus.instance.share(
+      ShareParams(
+        files: [XFile(path)],
+        text: 'Presentation: $title',
+        sharePositionOrigin: sharePositionOrigin,
+      ),
     );
   }
 

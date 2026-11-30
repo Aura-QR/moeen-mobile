@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:moean/core/theme/colors.dart';
 import 'package:moean/core/theme/text_styles.dart';
@@ -193,7 +193,7 @@ class TeacherTicketItemWidget extends StatelessWidget {
             ),
             verticalSpace4,
             Text(
-              '$ticketId • $repliesCount ${appTranslation().get('replies') ?? 'رد'}',
+              '$ticketId • $repliesCount ${appTranslation().get('replies')}',
               style: TextStylesManager.regular12.copyWith(color: ColorsManager.secondaryText),
             ),
             verticalSpace12,

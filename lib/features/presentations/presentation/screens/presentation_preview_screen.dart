@@ -1,6 +1,6 @@
 import 'dart:async';
 import 'dart:math';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:moean/core/theme/colors.dart';
 import 'package:moean/core/theme/text_styles.dart';
@@ -219,7 +219,7 @@ class _PresentationPreviewScreenState extends State<PresentationPreviewScreen> {
                         style: TextStylesManager.bold14.copyWith(color: theme.darkAccent),
                       ),
                       value: _isRandomPickerEnabled,
-                      activeColor: theme.primaryAccent,
+                      activeThumbColor: theme.primaryAccent,
                       onChanged: (val) {
                         setState(() {
                           _isRandomPickerEnabled = val;
@@ -645,7 +645,7 @@ class _PresentationPreviewScreenState extends State<PresentationPreviewScreen> {
                             width: 6,
                             height: 6,
                             decoration: BoxDecoration(
-                              color: index == 0 ? theme.primaryAccent : theme.primaryAccent.withOpacity(0.3),
+                              color: index == 0 ? theme.primaryAccent : theme.primaryAccent.withValues(alpha: 0.3),
                               shape: BoxShape.circle,
                             ),
                           )),
@@ -664,7 +664,7 @@ class _PresentationPreviewScreenState extends State<PresentationPreviewScreen> {
                           borderRadius: BorderRadius.circular(16),
                           boxShadow: [
                             BoxShadow(
-                              color: Colors.black.withOpacity(0.05),
+                              color: Colors.black.withValues(alpha: 0.05),
                               blurRadius: 10,
                               offset: const Offset(0, 4),
                             ),
@@ -888,7 +888,7 @@ class _PresentationPreviewScreenState extends State<PresentationPreviewScreen> {
       };
       return labels[type] ?? 'محتوى تعليمي';
     } catch (e) {
-      print('Error in _getSlideLabel for type $type: $e');
+      debugPrint('Error in _getSlideLabel for type $type: $e');
       return 'محتوى تعليمي';
     }
   }
@@ -929,10 +929,10 @@ class RandomPickerWidget extends StatefulWidget {
   final PresentationThemeData theme;
 
   const RandomPickerWidget({
-    Key? key,
+    super.key,
     required this.names,
     required this.theme,
-  }) : super(key: key);
+  });
 
   @override
   State<RandomPickerWidget> createState() => _RandomPickerWidgetState();
@@ -1006,18 +1006,18 @@ class _RandomPickerWidgetState extends State<RandomPickerWidget> {
                 color: isSelected 
                     ? widget.theme.primaryAccent 
                     : isHighlighted 
-                        ? widget.theme.primaryAccent.withOpacity(0.5) 
+                        ? widget.theme.primaryAccent.withValues(alpha: 0.5) 
                         : widget.theme.softContainer,
                 borderRadius: BorderRadius.circular(8),
                 border: Border.all(
                   color: isHighlighted || isSelected 
                       ? widget.theme.primaryAccent 
-                      : widget.theme.primaryAccent.withOpacity(0.3), 
+                      : widget.theme.primaryAccent.withValues(alpha: 0.3), 
                   width: isHighlighted || isSelected ? 2 : 1,
                 ),
                 boxShadow: isSelected ? [
                   BoxShadow(
-                    color: widget.theme.primaryAccent.withOpacity(0.4),
+                    color: widget.theme.primaryAccent.withValues(alpha: 0.4),
                     blurRadius: 8,
                     spreadRadius: 1,
                   )
@@ -1043,11 +1043,11 @@ class GreetingWidget extends StatelessWidget {
   final PresentationsCubit cubit;
 
   const GreetingWidget({
-    Key? key,
+    super.key,
     required this.text,
     required this.theme,
     required this.cubit,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {

@@ -1,3 +1,4 @@
+import 'package:flutter/widgets.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:moean/core/network/remote/api_service.dart';
 import 'package:moean/features/contact/presentation/cubit/contact_state.dart';
@@ -5,7 +6,7 @@ import 'package:moean/features/contact/presentation/cubit/contact_state.dart';
 class ContactCubit extends Cubit<ContactState> {
   ContactCubit() : super(ContactInitial());
 
-  static ContactCubit get(context) => BlocProvider.of(context);
+  static ContactCubit get(BuildContext context) => BlocProvider.of(context);
 
   List<dynamic> types = [];
   List<dynamic> myTickets = [];

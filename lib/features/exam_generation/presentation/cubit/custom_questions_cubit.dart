@@ -1,3 +1,4 @@
+import 'package:flutter/widgets.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:moean/features/exam_generation/domain/entities/exam_entities.dart';
 import 'package:moean/features/exam_generation/domain/usecases/get_my_questions_usecase.dart';
@@ -19,7 +20,7 @@ class CustomQuestionsCubit extends Cubit<CustomQuestionsState> {
     this._updateCustomQuestionUseCase,
   ) : super(CustomQuestionsInitial());
 
-  static CustomQuestionsCubit get(context) => BlocProvider.of(context);
+  static CustomQuestionsCubit get(BuildContext context) => BlocProvider.of(context);
 
   Future<void> fetchQuestions({bool isRefresh = false}) async {
     if (isRefresh) {

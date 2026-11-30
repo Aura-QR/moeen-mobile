@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:moean/features/reading_comprehension/presentation/widgets/reading_passage_tab.dart';
 import 'package:moean/features/reading_comprehension/presentation/widgets/reading_questions_tab.dart';
 import 'package:moean/features/reading_comprehension/presentation/widgets/reading_vocabulary_tab.dart';

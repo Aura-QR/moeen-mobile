@@ -14,7 +14,6 @@ class CreatorEntity {
 
 class AdminQuestionEntity extends QuestionEntity {
   final CreatorEntity? creator;
-  final String reviewStatus;
   final String difficulty;
 
   AdminQuestionEntity({
@@ -28,7 +27,7 @@ class AdminQuestionEntity extends QuestionEntity {
     required super.usageCount,
     required super.questionOrder,
     required super.points,
-    required this.reviewStatus,
+    required super.reviewStatus,
     required this.difficulty,
     this.creator,
   });

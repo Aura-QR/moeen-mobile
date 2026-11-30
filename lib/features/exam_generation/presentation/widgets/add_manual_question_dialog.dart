@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:moean/core/theme/colors.dart';
 import 'package:moean/core/theme/text_styles.dart';
 import 'package:moean/core/utils/constants/primary/primary_elevated_button.dart';
@@ -200,7 +200,7 @@ class _AddManualQuestionDialogState extends State<AddManualQuestionDialog> {
                                 Text('الدرس المرتبط بالسؤال', style: TextStylesManager.bold14.copyWith(color: ColorsManager.mainText)),
                                 verticalSpace8,
                                 DropdownButtonFormField<int>(
-                                  value: _selectedLessonId,
+                                  initialValue: _selectedLessonId,
                                   dropdownColor: ColorsManager.surfacePrimary,
                                   decoration: InputDecoration(
                                     filled: true,
@@ -317,7 +317,7 @@ class _AddManualQuestionDialogState extends State<AddManualQuestionDialog> {
                          Text('الإجابة الصحيحة', style: TextStylesManager.bold14.copyWith(color: ColorsManager.mainText)),
                          verticalSpace8,
                          DropdownButtonFormField<String>(
-                            value: _correctAnswerController.text.isEmpty ? null : _correctAnswerController.text,
+                            initialValue: _correctAnswerController.text.isEmpty ? null : _correctAnswerController.text,
                             dropdownColor: ColorsManager.surfacePrimary,
                             decoration: InputDecoration(
                               filled: true,

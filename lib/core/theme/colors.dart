@@ -1,5 +1,5 @@
 import 'package:moean/core/utils/cubit/theme/theme_cubit.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ColorsManager {
   static bool get isDark => themeCubit.isDarkMode;

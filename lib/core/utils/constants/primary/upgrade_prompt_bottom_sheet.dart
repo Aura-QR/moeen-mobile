@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:moean/core/theme/colors.dart';
 import 'package:moean/core/utils/constants/primary/upgrade_prompt_limit.dart';
 import 'package:moean/features/payment/presentation/widgets/web_checkout_close_on_launch.dart';

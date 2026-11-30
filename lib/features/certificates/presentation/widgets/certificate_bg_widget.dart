@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:moean/features/certificates/data/models/certificate_template_model.dart';
 import 'package:moean/features/certificates/presentation/widgets/templates/cert_bg_blue_academic.dart';
 import 'package:moean/features/certificates/presentation/widgets/templates/cert_bg_luxury_frame.dart';

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:moean/core/theme/colors.dart';
 import 'package:moean/core/utils/constants/spacing.dart';
 import 'package:moean/features/schedule/data/models/schedule_models.dart';

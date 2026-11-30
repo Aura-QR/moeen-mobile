@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:moean/core/utils/constants/primary/primary_text_field.dart';
 
 /// A text field that keeps its own controller (so the cursor never jumps) and

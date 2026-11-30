@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:moean/features/activities_plan/data/models/activities_grid_model.dart';
 import 'package:moean/features/activities_plan/presentation/cubit/activities_plan_cubit.dart';
 import 'package:moean/features/activities_plan/presentation/widgets/activities_domain_cell.dart';

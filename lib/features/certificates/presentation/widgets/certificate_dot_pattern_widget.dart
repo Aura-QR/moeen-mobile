@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Repeating radial dot pattern matching the React `Pattern` component:
 /// `radial-gradient(circle_at_20px_20px, #000 2px, transparent 0)`

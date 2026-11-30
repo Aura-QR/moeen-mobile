@@ -1,10 +1,9 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:moean/core/utils/constants/spacing.dart';
 import 'package:moean/features/documents/presentation/cubit/plan_form_cubit.dart';
 import 'package:moean/features/documents/presentation/widgets/plan_ai_suggestions_card.dart';
 import 'package:moean/features/documents/presentation/widgets/plan_checklist_sections.dart';
 import 'package:moean/features/documents/presentation/widgets/plan_header_section.dart';
-import 'package:moean/features/documents/presentation/widgets/plan_lessons_section.dart';
 import 'package:moean/features/documents/presentation/widgets/plan_media_and_design_sections.dart';
 import 'package:moean/features/documents/presentation/widgets/document_notes_section.dart';
 import 'package:moean/features/documents/presentation/widgets/plan_students_section.dart';
