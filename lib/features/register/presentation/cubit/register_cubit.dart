@@ -92,7 +92,11 @@ class RegisterCubit extends Cubit<RegisterState> {
           }
 
           token = response.token;
-          sl<SubscriptionCubit>().fetchCurrentSubscription();
+          // The cubit is a singleton: drop whatever the previous account left
+          // behind (e.g. an "expired" error) before loading the new one.
+          sl<SubscriptionCubit>()
+            ..clearData()
+            ..fetchCurrentSubscription(forceRefresh: true);
           if (!isClosed) emit(RegisterSuccessState(email: response.user.email));
           debugPrint('Register Success: $response');
         },

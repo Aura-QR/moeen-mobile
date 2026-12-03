@@ -79,7 +79,7 @@ class VerifyEmailScreen extends StatelessWidget {
                         verticalSpace20,
                         const VerifyEmailHeaderWidget(),
                         verticalSpace24,
-                        const VerifyEmailStepsWidget(),
+                        VerifyEmailStepsWidget(email: email),
                         verticalSpace28,
                         const VerifyEmailActionsWidget(),
                         verticalSpace20,

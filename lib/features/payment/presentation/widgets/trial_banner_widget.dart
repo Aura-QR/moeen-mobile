@@ -17,6 +17,9 @@ class TrialBannerWidget extends StatefulWidget {
       if (current.isSubscribed && !current.isSubscriptionExpired) {
         return false;
       }
+      if (!current.isSubscribed && !current.isInTrial && current.trialEndsAt == null) {
+        return false;
+      }
       return true;
     } else if (state is SubscriptionError) {
       if (state.error.contains('__402__') ||
@@ -67,8 +70,8 @@ class _TrialBannerWidgetState extends State<TrialBannerWidget> {
 
               if (current.isSubscribed && current.isSubscriptionExpired) {
                 // Subscribed but expired
-                return TrialBannerBarWidget(
-                  text: '⏰ انتهى اشتراكك المدفوع.',
+                return TrialBannerBarWidget(
+                  text: '⏰ انتهى اشتراكك المدفوع.',
                   color: ColorsManager.errorColor,
                 );
               }
@@ -77,27 +80,33 @@ class _TrialBannerWidgetState extends State<TrialBannerWidget> {
                 final days = current.dynamicDaysRemaining;
                 if (days <= 0) {
                   // Trial expired
-                  return TrialBannerBarWidget(
-                    text: '⏰ انتهت فترتك التجريبية المجانية.',
+                  return TrialBannerBarWidget(
+                    text: '⏰ انتهت فترتك التجريبية المجانية.',
                     color: ColorsManager.errorColor,
                   );
                 } else if (days == 1) {
-                  return TrialBannerBarWidget(
-                    text: '⚠️ آخر يوم في تجربتك المجانية!',
+                  return TrialBannerBarWidget(
+                    text: '⚠️ آخر يوم في تجربتك المجانية!',
                     color: ColorsManager.errorColor,
                   );
                 } else {
-                  return TrialBannerBarWidget(
-                    text: '🎉 متبقي $days أيام على التجربة المجانية',
+                  return TrialBannerBarWidget(
+                    text: '🎉 متبقي $days أيام على التجربة المجانية',
                     color:const Color(0xFFD97706),
                     // ColorsManager.primaryColor,
                   );
                 }
               }
 
+              // No trial was ever recorded (e.g. a brand-new account): there is
+              // nothing that expired, so show no banner.
+              if (current.trialEndsAt == null && !current.isSubscribed) {
+                return const SizedBox.shrink();
+              }
+
               // Not in trial and not subscribed -> Trial Expired
-              return TrialBannerBarWidget(
-                text: '⏰ انتهت فترتك التجريبية المجانية.',
+              return TrialBannerBarWidget(
+                text: '⏰ انتهت فترتك التجريبية المجانية.',
                 color: ColorsManager.errorColor,
               );
             } else if (state is SubscriptionError) {
@@ -110,8 +119,8 @@ class _TrialBannerWidgetState extends State<TrialBannerWidget> {
               if (state.error.contains('__402__') ||
                   state.error.contains('trial_expired') ||
                   state.error.contains('انتهت')) {
-                return TrialBannerBarWidget(
-                  text: '⏰ انتهت فترتك التجريبية المجانية.',
+                return TrialBannerBarWidget(
+                  text: '⏰ انتهت فترتك التجريبية المجانية.',
                   color: ColorsManager.errorColor,
                 );
               }

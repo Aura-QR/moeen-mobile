@@ -581,6 +581,8 @@
   "verify_email_step_2": "2. ابحث عن رسالة من منصة حضّر.",
   "verify_email_step_3": "3. اضغط على زر \"تأكيد بريدي الإلكتروني\".",
   "verify_email_step_4": "4. إذا لم تجد الرسالة، يرجى فحص مجلد الرسائل غير المرغوب فيها (Spam).",
+  "ministry_outlook_hint_before": "رسالة التأكيد في صندوق بريد الوزارة: افتح ",
+  "ministry_outlook_hint_after": " وادخل بنفس البريد وكلمة المرور التي تدخل بها مدرستي. إن لم تجدها فابحث في مجلد Junk.",
   "resend_verification_link": "إعادة إرسال رابط التأكيد",
   "resend_verification_cooldown": "إعادة الإرسال بعد ({seconds} ث)",
   "continue_to_platform": "المتابعة إلى المنصة",

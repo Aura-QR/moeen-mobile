@@ -218,8 +218,15 @@ class _SubscriptionButtonState extends State<_SubscriptionButton> {
           daysRemaining = current?.trialDaysRemaining ?? teacher?.trialDaysRemaining ?? 0;
         }
 
+        // Nothing has arrived yet (e.g. right after sign-up): that is not
+        // "expired", so show the neutral button until the data loads.
+        final bool hasData = current != null || teacher != null;
+
         final bool isExpired;
-        if (isSubscribed) {
+        if (!hasData || (!isSubscribed && !isInTrial && trialEndsAt == null)) {
+          // No data yet, or no trial/subscription ever recorded.
+          isExpired = false;
+        } else if (isSubscribed) {
           isExpired = subscriptionEndsAt != null && subscriptionEndsAt.isBefore(DateTime.now());
         } else if (isInTrial) {
           isExpired = (trialEndsAt != null && trialEndsAt.isBefore(DateTime.now())) || daysRemaining <= 0;

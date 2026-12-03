@@ -3,7 +3,9 @@ import 'package:moean/core/network/remote/api_service.dart';
 import 'package:moean/core/theme/colors.dart';
 import 'package:moean/core/theme/text_styles.dart';
 import 'package:moean/core/utils/constants/constants.dart';
+import 'package:moean/core/utils/constants/primary/ministry_outlook_hint.dart';
 import 'package:moean/core/utils/constants/spacing.dart';
+import 'package:moean/core/utils/ministry_email.dart';
 
 class EmailVerificationBanner extends StatefulWidget {
   final bool isEmailVerified;
@@ -81,11 +83,24 @@ class _EmailVerificationBannerState extends State<EmailVerificationBanner> {
             ),
             horizontalSpace8,
             Expanded(
-              child: Text(
-                appTranslation().get('email_unverified_banner'),
-                style: TextStylesManager.bold12.copyWith(
-                  color: const Color(0xFF8A5807),
-                ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    appTranslation().get('email_unverified_banner'),
+                    style: TextStylesManager.bold12.copyWith(
+                      color: const Color(0xFF8A5807),
+                    ),
+                  ),
+                  if (isMinistryEmail(widget.email)) verticalSpace4,
+                  MinistryOutlookHint(
+                    email: widget.email,
+                    style: TextStylesManager.regular12.copyWith(
+                      color: const Color(0xFF8A5807),
+                    ),
+                    linkColor: ColorsManager.primaryColor,
+                  ),
+                ],
               ),
             ),
             InkWell(

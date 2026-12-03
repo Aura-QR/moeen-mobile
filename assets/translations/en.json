@@ -581,6 +581,8 @@
   "verify_email_step_2": "2. Search for a message from Haddher platform.",
   "verify_email_step_3": "3. Click on \"Confirm my email\" button.",
   "verify_email_step_4": "4. If you don't find the message, please check your Spam folder.",
+  "ministry_outlook_hint_before": "The confirmation email is in your ministry mailbox: open ",
+  "ministry_outlook_hint_after": " and sign in with the same email and password you use for Madrasati. If you can't find it, check the Junk folder.",
   "resend_verification_link": "Resend confirmation link",
   "resend_verification_cooldown": "Resend after ({seconds}s)",
   "continue_to_platform": "Continue to Platform",
